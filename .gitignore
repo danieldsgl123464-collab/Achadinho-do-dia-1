@@ -1,4 +1,9 @@
-# Gradle files
+promo-dinamico/
+│
+├── index.html
+├── style.css
+└── promos.js
+ Gradle files
 .gradle/
 build/
 
